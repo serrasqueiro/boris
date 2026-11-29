@@ -173,7 +173,7 @@ int btc_run_batch (FILE* fOut, gList& aBatch, gString& lastLine)
 	 if ( outBuf[ 0 ]>=' ' ) {
 	     lastLine.Set( outBuf );
 	 }
-	 fclose( aPipe );
+	 pclose( aPipe );
      }
  }
  if ( sWarnChrs.Length() ) {

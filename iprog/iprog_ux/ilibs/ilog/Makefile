@@ -15,7 +15,7 @@ CC_DEFS=$(CC_DEF) $(CC_BASIC)
 CC_DEBUG=-g $(CC_DEFS) $(CC_DEBUG_DEF)
 CCINCLUDE=-I$(INCLUDE)
 #CFLAGS=-O2 -Wall $(SHLIB_CFLAGS)
-CFLAGS=-O2 -Wall -Werror -Wdeprecated -Wwrite-strings $(SHLIB_CFLAGS)
+CFLAGS=-O2 -Wall -Werror -Wdeprecated -Wwrite-strings -Wno-error=overloaded-virtual $(SHLIB_CFLAGS)
 CC=g++
 CC_OPT=$(CC_DEBUG) $(CCINCLUDE)
 LIB_PATH=$(INCLUDE)

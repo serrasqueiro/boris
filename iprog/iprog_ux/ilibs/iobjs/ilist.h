@@ -62,7 +62,7 @@ public:
 	return size;
     }
 
-    int GetInt () {
+    virtual int GetInt () {
 	return (int)size;
     }
 
@@ -175,8 +175,8 @@ public:
     virtual ~gList () ;
 
     // Get methods
-
-    int GetInt (unsigned idx) ;
+    using gListGeneric::GetInt;
+    virtual int GetInt (unsigned idx) ;
 
     virtual int GetListInt (unsigned idx, eStrict strictness=relaxed) ;
 

@@ -17,7 +17,8 @@ CCINCLUDE=-I$(INCLUDE)
 #CFLAGS=-O2 -Wcast-qual
 #CFLAGS_GCC_3=-Wnormalized=none
 #CFLAGS=-O2 -Wno-deprecated -Wno-write-strings $(SHLIB_CFLAGS)
-CEXTRA=-Wno-unused -Wdeprecated
+CEXTRA=-Wno-unused -Wdeprecated -Wno-error=overloaded-virtual
+
 CFLAGS=-O2 -Wall -Werror -Wwrite-strings $(CEXTRA) $(SHLIB_CFLAGS)
 CC_OPT=$(CC_DEBUG)
 

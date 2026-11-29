@@ -2,7 +2,7 @@
 #define LIB_IMEDIA_X_H
 
 #define LIB_IMEDIA_VERSION_MAJOR	2
-#define LIB_IMEDIA_VERSION_MINOR	1
+#define LIB_IMEDIA_VERSION_MINOR	2
 
 #include "inames.h"
 #include "ibases.h"

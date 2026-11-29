@@ -59,6 +59,8 @@ public:
 
     // Get methods
     virtual gStorage* GetNewObjectFromFormat (const char* s) ;
+
+    using gList::Find;
     virtual unsigned Find (gString& s, gString& sSubStr, int iCriteria) ;
 
 protected:

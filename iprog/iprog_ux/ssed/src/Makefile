@@ -14,7 +14,8 @@ CCINCLUDE=-I$(INCLUDE) \
 		-I$(INCLUDE3)
 
 #CEXTRA=-Wall -Wno-write-strings
-CEXTRA=-Wall -Werror -Wno-write-strings -Wno-stringop-truncation
+CEXTRA=-Wall -Werror -Wno-write-strings -Wno-stringop-truncation -Wno-error=overloaded-virtual
+
 CFLAGS=-O2 $(CEXTRA)
 LINK_OPT=-Wl,-rpath,$(INCLUDE):$(INCLUDE2):$(INCLUDE3)
 CC=g++

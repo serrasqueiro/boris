@@ -3,10 +3,10 @@
 // A simple sed, with multiple commands.
 
 
-#define thisProgramVersion "Version 1.3"
-#define thisProgramCopyright "Prized Season & Sons"
-#define thisProgramYear 2017
-#define thisProgramCopy "This is free software (GPL)\n\
+#define thisProgramVersion "Version 1.3b"
+#define thisProgramCopyright "Declaratived"
+#define thisProgramYear 2026
+#define thisProgramCopy "This is free software (MIT)\n\
 There is no warranty, not even for MERCHANTABILITY or\n\
 FITNESS FOR A PARTICULAR PURPOSE."
 
